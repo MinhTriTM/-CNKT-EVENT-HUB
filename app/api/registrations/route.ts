@@ -3,7 +3,6 @@ import { first, run } from "@/lib/data";
 import {
   DUPLICATE_MESSAGE,
   IP_LIMIT_PER_HOUR,
-  MAX_BODY_BYTES,
   RATE_WINDOW_MS,
   STUDENT_LIMIT_PER_HOUR,
   bodyTooLarge,
